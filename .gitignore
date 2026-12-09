@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.pkl
+*.h5
+
+# Node
+node_modules/
+/build
+/dist
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data
+*.csv
+*.xlsx
+*.json
+!package.json
+!backend/data/*.csv
+
+# Jupyter and local virtual environments
+.venv/
+.ipynb_checkpoints/

@@ -1,0 +1,9 @@
+# Core notebook environment
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+joblib
+jupyterlab
+ipykernel
